@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-02",
+  "capturedAt": "2026-12-03",
   "source": "https://docs.typesafe.ai/llms.txt",
   "llmsHash": "eec0841a2dbb",
   "docs": [
@@ -413,8 +413,8 @@
       "section": "reference",
       "kind": "official",
       "officialPath": "models.md",
-      "size": 8177,
-      "hash": "09ff62cff4c5",
+      "size": 8242,
+      "hash": "fc7d72bc5dd2",
       "translatedAtHash": "b643bc957614"
     },
     {
