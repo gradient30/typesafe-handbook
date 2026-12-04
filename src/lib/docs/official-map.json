@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-03",
+  "capturedAt": "2026-12-04",
   "source": "https://docs.typesafe.ai/llms.txt",
-  "llmsHash": "eec0841a2dbb",
+  "llmsHash": "7a52f9aaa6b1",
   "docs": [
     {
       "slug": "architecture",
@@ -800,8 +800,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "integrations.md",
-      "size": 1062,
-      "hash": "a89e759ef662",
+      "size": 1829,
+      "hash": "05c6ba638f5e",
       "translatedAtHash": null
     },
     {
@@ -809,8 +809,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/langchain_quickstart.md",
-      "size": 18481,
-      "hash": "801c7d607644",
+      "size": 18517,
+      "hash": "4cdbe88591f8",
       "translatedAtHash": null
     },
     {
@@ -818,8 +818,26 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/langchain_safety_gate.md",
-      "size": 56472,
-      "hash": "3f06975fb90f",
+      "size": 56598,
+      "hash": "955bbf047592",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "cookbooks/pydantic_ai_quickstart",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "cookbooks/pydantic_ai_quickstart.md",
+      "size": 16608,
+      "hash": "0cc7aa50266d",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "cookbooks/pydantic_ai_banking_assistant",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "cookbooks/pydantic_ai_banking_assistant.md",
+      "size": 53079,
+      "hash": "ffb4eeec4ba6",
       "translatedAtHash": null
     }
   ]
