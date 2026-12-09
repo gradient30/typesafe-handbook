@@ -1,5 +1,90 @@
 [
   {
+    "id": "202612090301",
+    "capturedAt": "2026-12-09T03:01:57.325Z",
+    "summary": "7 处官网变动（新增 2 / 改动 1 / 删除 4）",
+    "llmsHash": "5be016a5386f",
+    "changes": [
+      {
+        "kind": "removed",
+        "slug": "patterns/intent-routing",
+        "title": "patterns/intent-routing",
+        "officialUrl": "https://docs.typesafe.ai/patterns/intent-routing",
+        "handbookHref": "/docs/patterns/intent-routing",
+        "location": "侧栏「模式」→「patterns/intent-routing」· 本站 /docs/patterns/intent-routing",
+        "prevHash": "50db5989ad01",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "sdk/python/usage",
+        "title": "sdk/python/usage",
+        "officialUrl": "https://docs.typesafe.ai/sdk/python/usage",
+        "handbookHref": "/docs/sdk/python/usage",
+        "location": "侧栏「SDK」→「sdk/python/usage」· 本站 /docs/sdk/python/usage",
+        "prevHash": "bd11cbe5cbcb",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "api",
+        "title": "api",
+        "officialUrl": "https://docs.typesafe.ai/api",
+        "handbookHref": "/docs/api",
+        "location": "侧栏「参考」→「api」· 本站 /docs/api",
+        "prevHash": "37f0f3a41917",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "model-jaggedness/jev-1.13",
+        "title": "model-jaggedness/jev-1.13",
+        "officialUrl": "https://docs.typesafe.ai/model-jaggedness/jev-1.13",
+        "handbookHref": "/docs/model-jaggedness/jev-1.13",
+        "location": "侧栏「参考」→「model-jaggedness/jev-1.13」· 本站 /docs/model-jaggedness/jev-1.13",
+        "prevHash": "8af0f8ff8aeb",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "integrations",
+        "title": "Integrations",
+        "officialUrl": "https://docs.typesafe.ai/integrations",
+        "handbookHref": "/docs/integrations",
+        "location": "侧栏「参考」→「Integrations」· 本站 /docs/integrations",
+        "prevHash": "05c6ba638f5e",
+        "nextHash": "3459503c180b",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "added",
+        "slug": "cookbooks/dspy_quickstart",
+        "title": "DSPy quickstart",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks/dspy_quickstart",
+        "handbookHref": "/docs/cookbooks/dspy_quickstart",
+        "location": "侧栏「食谱」→「DSPy quickstart」· 本站 /docs/cookbooks/dspy_quickstart",
+        "prevHash": null,
+        "nextHash": "7b97983e1e80",
+        "note": "官网新增页面，等待每日例行汉化写入中文页。"
+      },
+      {
+        "kind": "added",
+        "slug": "cookbooks/question_tuning",
+        "title": "Question tuning",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks/question_tuning",
+        "handbookHref": "/docs/cookbooks/question_tuning",
+        "location": "侧栏「食谱」→「Question tuning」· 本站 /docs/cookbooks/question_tuning",
+        "prevHash": null,
+        "nextHash": "f2e4ded29912",
+        "note": "官网新增页面，等待每日例行汉化写入中文页。"
+      }
+    ]
+  },
+  {
     "id": "202612081726",
     "capturedAt": "2026-12-08T17:26:26.149Z",
     "summary": "4 处官网变动（新增 0 / 改动 0 / 删除 4）",

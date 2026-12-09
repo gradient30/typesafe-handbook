@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-08",
+  "capturedAt": "2026-12-09",
   "source": "https://docs.typesafe.ai/llms.txt",
-  "llmsHash": "7a52f9aaa6b1",
+  "llmsHash": "5be016a5386f",
   "docs": [
     {
       "slug": "architecture",
@@ -800,8 +800,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "integrations.md",
-      "size": 1829,
-      "hash": "05c6ba638f5e",
+      "size": 2512,
+      "hash": "3459503c180b",
       "translatedAtHash": null
     },
     {
@@ -838,6 +838,24 @@
       "officialPath": "cookbooks/pydantic_ai_banking_assistant.md",
       "size": 53079,
       "hash": "486e0b20ec16",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "cookbooks/dspy_quickstart",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "cookbooks/dspy_quickstart.md",
+      "size": 17955,
+      "hash": "7b97983e1e80",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "cookbooks/question_tuning",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "cookbooks/question_tuning.md",
+      "size": 60351,
+      "hash": "f2e4ded29912",
       "translatedAtHash": null
     }
   ]
