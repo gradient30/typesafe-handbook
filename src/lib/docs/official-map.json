@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-12",
   "source": "https://docs.typesafe.ai/llms.txt",
-  "llmsHash": "26b59e7c4fc4",
+  "llmsHash": "96ebbb78bcb1",
   "docs": [
     {
       "slug": "architecture",
@@ -215,8 +215,8 @@
       "section": "demos",
       "kind": "official",
       "officialPath": "demos.md",
-      "size": 2136,
-      "hash": "5e19ffeac40b",
+      "size": 2557,
+      "hash": "0d5e4270f852",
       "translatedAtHash": "df111cec8c26"
     },
     {
@@ -874,6 +874,15 @@
       "officialPath": "cookbooks/n8n_support_triage.md",
       "size": 31065,
       "hash": "7546ad5f9bfa",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "demos/generative-ui",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "demos/generative-ui.md",
+      "size": 15919,
+      "hash": "d03fc14ff075",
       "translatedAtHash": null
     }
   ]
