@@ -1,5 +1,145 @@
 [
   {
+    "id": "202612131045",
+    "capturedAt": "2026-12-13T10:45:48.452Z",
+    "summary": "12 处官网变动（新增 3 / 改动 5 / 删除 4）",
+    "llmsHash": "255f53a74ec3",
+    "changes": [
+      {
+        "kind": "modified",
+        "slug": "cookbooks",
+        "title": "Cookbooks",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks",
+        "handbookHref": "/docs/cookbooks",
+        "location": "侧栏「食谱」→「Cookbooks」· 本站 /docs/cookbooks",
+        "prevHash": "88129c515445",
+        "nextHash": "820678a15cfc",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "introduction/quickstart",
+        "title": "Quick start",
+        "officialUrl": "https://docs.typesafe.ai/introduction/quickstart",
+        "handbookHref": "/docs/introduction/quickstart",
+        "location": "侧栏「入门」→「Quick start」· 本站 /docs/introduction/quickstart",
+        "prevHash": "5d815c1f16d1",
+        "nextHash": "39624472b4e6",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "concepts/how-to-build-with-system-one",
+        "title": "How to build with TypeSafe",
+        "officialUrl": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one",
+        "handbookHref": "/docs/concepts/how-to-build-with-system-one",
+        "location": "侧栏「TypeSafe 基础」→「How to build with TypeSafe」· 本站 /docs/concepts/how-to-build-with-system-one",
+        "prevHash": "f42521bea1b9",
+        "nextHash": "32bf3f83714f",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "patterns",
+        "title": "Patterns",
+        "officialUrl": "https://docs.typesafe.ai/patterns",
+        "handbookHref": "/docs/patterns",
+        "location": "侧栏「模式」→「Patterns」· 本站 /docs/patterns",
+        "prevHash": "a08c454b7f2d",
+        "nextHash": "398f72878fc7",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "patterns/intent-routing",
+        "title": "patterns/intent-routing",
+        "officialUrl": "https://docs.typesafe.ai/patterns/intent-routing",
+        "handbookHref": "/docs/patterns/intent-routing",
+        "location": "侧栏「模式」→「patterns/intent-routing」· 本站 /docs/patterns/intent-routing",
+        "prevHash": "50db5989ad01",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "demos",
+        "title": "Made with Jev",
+        "officialUrl": "https://docs.typesafe.ai/demos",
+        "handbookHref": "/docs/demos",
+        "location": "侧栏「演示」→「Made with Jev」· 本站 /docs/demos",
+        "prevHash": "0d5e4270f852",
+        "nextHash": "1dd4006ba678",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "sdk/python/usage",
+        "title": "sdk/python/usage",
+        "officialUrl": "https://docs.typesafe.ai/sdk/python/usage",
+        "handbookHref": "/docs/sdk/python/usage",
+        "location": "侧栏「SDK」→「sdk/python/usage」· 本站 /docs/sdk/python/usage",
+        "prevHash": "bd11cbe5cbcb",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "api",
+        "title": "api",
+        "officialUrl": "https://docs.typesafe.ai/api",
+        "handbookHref": "/docs/api",
+        "location": "侧栏「参考」→「api」· 本站 /docs/api",
+        "prevHash": "37f0f3a41917",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "model-jaggedness/jev-1.13",
+        "title": "model-jaggedness/jev-1.13",
+        "officialUrl": "https://docs.typesafe.ai/model-jaggedness/jev-1.13",
+        "handbookHref": "/docs/model-jaggedness/jev-1.13",
+        "location": "侧栏「参考」→「model-jaggedness/jev-1.13」· 本站 /docs/model-jaggedness/jev-1.13",
+        "prevHash": "8af0f8ff8aeb",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "added",
+        "slug": "patterns/collapse-duplicates",
+        "title": "Collapse duplicates",
+        "officialUrl": "https://docs.typesafe.ai/patterns/collapse-duplicates",
+        "handbookHref": "/docs/patterns/collapse-duplicates",
+        "location": "侧栏「模式」→「Collapse duplicates」· 本站 /docs/patterns/collapse-duplicates",
+        "prevHash": null,
+        "nextHash": "5bcaf418e490",
+        "note": "官网新增页面，等待每日例行汉化写入中文页。"
+      },
+      {
+        "kind": "added",
+        "slug": "cookbooks/web_search_answers",
+        "title": "Answers from web search",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks/web_search_answers",
+        "handbookHref": "/docs/cookbooks/web_search_answers",
+        "location": "侧栏「食谱」→「Answers from web search」· 本站 /docs/cookbooks/web_search_answers",
+        "prevHash": null,
+        "nextHash": "961a8d4c4299",
+        "note": "官网新增页面，等待每日例行汉化写入中文页。"
+      },
+      {
+        "kind": "added",
+        "slug": "demos/web-search-answers",
+        "title": "Answering from web search, one decision at a time",
+        "officialUrl": "https://docs.typesafe.ai/demos/web-search-answers",
+        "handbookHref": "/docs/demos/web-search-answers",
+        "location": "侧栏「演示」→「Answering from web search, one decision at a time」· 本站 /docs/demos/web-search-answers",
+        "prevHash": null,
+        "nextHash": "1b367842f0a6",
+        "note": "官网新增页面，等待每日例行汉化写入中文页。"
+      }
+    ]
+  },
+  {
     "id": "202612122115",
     "capturedAt": "2026-12-12T21:15:14.886Z",
     "summary": "6 处官网变动（新增 1 / 改动 1 / 删除 4）",

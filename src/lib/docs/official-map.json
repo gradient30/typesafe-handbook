@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-12",
+  "capturedAt": "2026-12-13",
   "source": "https://docs.typesafe.ai/llms.txt",
-  "llmsHash": "96ebbb78bcb1",
+  "llmsHash": "255f53a74ec3",
   "docs": [
     {
       "slug": "architecture",
@@ -35,8 +35,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "/cookbooks",
-      "size": 10199,
-      "hash": "88129c515445",
+      "size": 10493,
+      "hash": "820678a15cfc",
       "translatedAtHash": "0fa0717f3815"
     },
     {
@@ -71,8 +71,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "introduction/quickstart.md",
-      "size": 15845,
-      "hash": "5d815c1f16d1",
+      "size": 15533,
+      "hash": "39624472b4e6",
       "translatedAtHash": "c30183944985"
     },
     {
@@ -80,8 +80,8 @@
       "section": "foundations",
       "kind": "official",
       "officialPath": "concepts/how-to-build-with-system-one.md",
-      "size": 20178,
-      "hash": "f42521bea1b9",
+      "size": 20241,
+      "hash": "32bf3f83714f",
       "translatedAtHash": "d9f4d34c1349"
     },
     {
@@ -170,8 +170,8 @@
       "section": "patterns",
       "kind": "official",
       "officialPath": "patterns.md",
-      "size": 3600,
-      "hash": "a08c454b7f2d",
+      "size": 4015,
+      "hash": "398f72878fc7",
       "translatedAtHash": "570ac5ae2a45"
     },
     {
@@ -215,8 +215,8 @@
       "section": "demos",
       "kind": "official",
       "officialPath": "demos.md",
-      "size": 2557,
-      "hash": "0d5e4270f852",
+      "size": 2848,
+      "hash": "1dd4006ba678",
       "translatedAtHash": "df111cec8c26"
     },
     {
@@ -883,6 +883,33 @@
       "officialPath": "demos/generative-ui.md",
       "size": 15919,
       "hash": "d03fc14ff075",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "patterns/collapse-duplicates",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "patterns/collapse-duplicates.md",
+      "size": 8411,
+      "hash": "5bcaf418e490",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "cookbooks/web_search_answers",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "cookbooks/web_search_answers.md",
+      "size": 45497,
+      "hash": "961a8d4c4299",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "demos/web-search-answers",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "demos/web-search-answers.md",
+      "size": 6142,
+      "hash": "1b367842f0a6",
       "translatedAtHash": null
     }
   ]
