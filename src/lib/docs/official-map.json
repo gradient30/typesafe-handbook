@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-13",
+  "capturedAt": "2026-12-14",
   "source": "https://docs.typesafe.ai/llms.txt",
   "llmsHash": "255f53a74ec3",
   "docs": [
@@ -188,8 +188,8 @@
       "section": "patterns",
       "kind": "official",
       "officialPath": "patterns/confidence-routing.md",
-      "size": 6417,
-      "hash": "40801fbe6512",
+      "size": 7993,
+      "hash": "1d10c419ab11",
       "translatedAtHash": "7a4de8d39a24"
     },
     {
@@ -197,8 +197,8 @@
       "section": "patterns",
       "kind": "official",
       "officialPath": "patterns/fan-out.md",
-      "size": 4765,
-      "hash": "0a33742778e0",
+      "size": 7204,
+      "hash": "e415c48b62dc",
       "translatedAtHash": "8d7a251ea6b7"
     },
     {
@@ -224,8 +224,8 @@
       "section": "demos",
       "kind": "official",
       "officialPath": "demos/smart-home.md",
-      "size": 3616,
-      "hash": "aba01a375d44",
+      "size": 3765,
+      "hash": "1cad2cb24773",
       "translatedAtHash": "155c0af9a4ae"
     },
     {
@@ -422,8 +422,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/autoformat.md",
-      "size": 42104,
-      "hash": "b494909fea1b",
+      "size": 42193,
+      "hash": "dd8fb6d81b6d",
       "translatedAtHash": "c23355f56ea5"
     },
     {
@@ -440,8 +440,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/citation_check.md",
-      "size": 18608,
-      "hash": "277db93c0efe",
+      "size": 18710,
+      "hash": "972ed7d5b1b3",
       "translatedAtHash": "2497e2c62a4c"
     },
     {
@@ -449,8 +449,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/classification_using_confidence.md",
-      "size": 33251,
-      "hash": "7fe0456f8511",
+      "size": 33104,
+      "hash": "8f25d7bffee6",
       "translatedAtHash": "20afd8e6c651"
     },
     {
@@ -458,8 +458,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/classifying_rag_passages.md",
-      "size": 36968,
-      "hash": "e08971f369c9",
+      "size": 37072,
+      "hash": "d1d3973dcdc2",
       "translatedAtHash": "fbe9208da48e"
     },
     {
@@ -485,8 +485,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/date_extraction_cookbook.md",
-      "size": 24358,
-      "hash": "4bce259348fa",
+      "size": 24551,
+      "hash": "e6a85bb661d0",
       "translatedAtHash": "c216cb3d293a"
     },
     {
@@ -503,8 +503,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/function_calling.md",
-      "size": 32645,
-      "hash": "052be712b21b",
+      "size": 32845,
+      "hash": "0ecf0d9d4f27",
       "translatedAtHash": "d6301a7e0e6e"
     },
     {
@@ -521,8 +521,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/llm_guardrails.md",
-      "size": 27717,
-      "hash": "3c7bcad69cb9",
+      "size": 27823,
+      "hash": "7126f8207ec5",
       "translatedAtHash": "fb5935988e2c"
     },
     {
@@ -557,8 +557,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/sde_cascade.md",
-      "size": 25641,
-      "hash": "eee3cceac2a8",
+      "size": 25802,
+      "hash": "cd551d7f39d4",
       "translatedAtHash": "03675753d74f"
     },
     {
@@ -566,8 +566,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/semantic_find.md",
-      "size": 39649,
-      "hash": "7dd4952309ea",
+      "size": 39809,
+      "hash": "4e241715be40",
       "translatedAtHash": "7e30135ddc67"
     },
     {
@@ -575,8 +575,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/skill_suggestion.md",
-      "size": 47871,
-      "hash": "172625c257fe",
+      "size": 48297,
+      "hash": "edbc43fe9010",
       "translatedAtHash": "fb53dc000c8b"
     },
     {
@@ -584,8 +584,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/twitch_chat_filter.md",
-      "size": 25758,
-      "hash": "290e9e8ecc54",
+      "size": 25953,
+      "hash": "35ecd5efb7db",
       "translatedAtHash": "5cb7a3d1d62e"
     },
     {
@@ -683,8 +683,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/reading_scanned_documents.md",
-      "size": 27639,
-      "hash": "1e21d8ac5c4d",
+      "size": 28015,
+      "hash": "b303be15187c",
       "translatedAtHash": null
     },
     {
@@ -692,8 +692,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/ocr_confidence_bounding_boxes.md",
-      "size": 23775,
-      "hash": "7b7fc70c1174",
+      "size": 23875,
+      "hash": "e0040c146036",
       "translatedAtHash": null
     },
     {
@@ -701,8 +701,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/feeder_watch.md",
-      "size": 36115,
-      "hash": "ebd925f85175",
+      "size": 36208,
+      "hash": "cad1c06e0d6e",
       "translatedAtHash": null
     },
     {
@@ -737,8 +737,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "patterns/noul-screen.md",
-      "size": 7085,
-      "hash": "4ab6ef9b82a4",
+      "size": 8747,
+      "hash": "f980d714595e",
       "translatedAtHash": null
     },
     {
@@ -746,8 +746,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "patterns/companion-noul.md",
-      "size": 7882,
-      "hash": "38e1e00d1d70",
+      "size": 9580,
+      "hash": "1b98c474ceae",
       "translatedAtHash": null
     },
     {
@@ -755,8 +755,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "patterns/probability-routing.md",
-      "size": 5724,
-      "hash": "c0cdb992562e",
+      "size": 8043,
+      "hash": "81c6fe5b85f3",
       "translatedAtHash": null
     },
     {
@@ -773,8 +773,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/verify_llm_outputs.md",
-      "size": 33565,
-      "hash": "e09c72d7a3b9",
+      "size": 33823,
+      "hash": "98e517053552",
       "translatedAtHash": null
     },
     {
@@ -782,8 +782,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/infinite_cardinality_choice.md",
-      "size": 66326,
-      "hash": "a9c008065404",
+      "size": 66374,
+      "hash": "63f10f99d6bf",
       "translatedAtHash": null
     },
     {
@@ -809,8 +809,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/langchain_quickstart.md",
-      "size": 18893,
-      "hash": "8b08ef8c83cd",
+      "size": 18995,
+      "hash": "ffb45c1fbb71",
       "translatedAtHash": null
     },
     {
@@ -818,8 +818,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/langchain_safety_gate.md",
-      "size": 57013,
-      "hash": "3047f6c301ca",
+      "size": 57115,
+      "hash": "9e52f6602aef",
       "translatedAtHash": null
     },
     {
@@ -827,8 +827,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/pydantic_ai_quickstart.md",
-      "size": 16962,
-      "hash": "abb6b56152b3",
+      "size": 17066,
+      "hash": "c3b1a6b6b76c",
       "translatedAtHash": null
     },
     {
@@ -836,8 +836,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/pydantic_ai_banking_assistant.md",
-      "size": 53455,
-      "hash": "df0a3ef2d6ae",
+      "size": 53559,
+      "hash": "d8c07c02d552",
       "translatedAtHash": null
     },
     {
@@ -863,8 +863,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/n8n_quickstart.md",
-      "size": 13388,
-      "hash": "42177561a0c1",
+      "size": 13495,
+      "hash": "152156eaa228",
       "translatedAtHash": null
     },
     {
@@ -872,8 +872,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/n8n_support_triage.md",
-      "size": 31065,
-      "hash": "7546ad5f9bfa",
+      "size": 31271,
+      "hash": "fc2ccbac1c84",
       "translatedAtHash": null
     },
     {
@@ -890,8 +890,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "patterns/collapse-duplicates.md",
-      "size": 8411,
-      "hash": "5bcaf418e490",
+      "size": 8609,
+      "hash": "7e7869f29d77",
       "translatedAtHash": null
     },
     {
