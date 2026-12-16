@@ -4,8 +4,8 @@
   "timeOfDay": "09:00",
   "fingerprint": "GitHub Actions 每 6 小时对照官网指纹",
   "translate": "每天 09:00（北京时间）重译变动页，写入同步日志并推送到仓库",
-  "lastCheckAt": "2026-12-16T08:15:45.052Z",
-  "lastChangeAt": "2026-12-16T08:15:45.052Z",
+  "lastCheckAt": "2026-12-16T20:35:10.107Z",
+  "lastChangeAt": "2026-12-16T20:35:10.107Z",
   "llmsHash": "255f53a74ec3",
   "status": "stale"
 }
