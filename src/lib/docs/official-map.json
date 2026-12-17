@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-16",
+  "capturedAt": "2026-12-17",
   "source": "https://docs.typesafe.ai/llms.txt",
-  "llmsHash": "255f53a74ec3",
+  "llmsHash": "977d98355dc7",
   "docs": [
     {
       "slug": "architecture",
@@ -413,8 +413,8 @@
       "section": "reference",
       "kind": "official",
       "officialPath": "models.md",
-      "size": 8618,
-      "hash": "a0b71b4d9069",
+      "size": 11382,
+      "hash": "d9ef842d6468",
       "translatedAtHash": "b643bc957614"
     },
     {
@@ -611,8 +611,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "images.md",
-      "size": 21562,
-      "hash": "a6383680f5a1",
+      "size": 21667,
+      "hash": "5d2290c35249",
       "translatedAtHash": "dff7a319d723"
     },
     {
@@ -728,8 +728,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "changelog.md",
-      "size": 1596,
-      "hash": "0ffa01674907",
+      "size": 2588,
+      "hash": "251aa07e8c7f",
       "translatedAtHash": null
     },
     {
@@ -910,6 +910,15 @@
       "officialPath": "demos/web-search-answers.md",
       "size": 6142,
       "hash": "1b367842f0a6",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "api/regional-endpoints",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "api/regional-endpoints.md",
+      "size": 3453,
+      "hash": "3c23d347c6bb",
       "translatedAtHash": null
     }
   ]
