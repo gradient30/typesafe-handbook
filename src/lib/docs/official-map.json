@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-23",
+  "capturedAt": "2026-12-24",
   "source": "https://docs.typesafe.ai/llms.txt",
-  "llmsHash": "977d98355dc7",
+  "llmsHash": "1e13435c10a5",
   "docs": [
     {
       "slug": "architecture",
@@ -35,8 +35,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "/cookbooks",
-      "size": 10493,
-      "hash": "820678a15cfc",
+      "size": 10972,
+      "hash": "f614e8f81f5f",
       "translatedAtHash": "0fa0717f3815"
     },
     {
@@ -107,8 +107,8 @@
       "section": "foundations",
       "kind": "official",
       "officialPath": "concepts/use-case-map.md",
-      "size": 28423,
-      "hash": "68959a013155",
+      "size": 28417,
+      "hash": "cfbbe78a8e34",
       "translatedAtHash": "8fcbbe46f7b5"
     },
     {
@@ -188,8 +188,8 @@
       "section": "patterns",
       "kind": "official",
       "officialPath": "patterns/confidence-routing.md",
-      "size": 7993,
-      "hash": "1d10c419ab11",
+      "size": 7990,
+      "hash": "04099bc5d603",
       "translatedAtHash": "7a4de8d39a24"
     },
     {
@@ -440,8 +440,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/citation_check.md",
-      "size": 18710,
-      "hash": "972ed7d5b1b3",
+      "size": 18839,
+      "hash": "8094d71f10f6",
       "translatedAtHash": "2497e2c62a4c"
     },
     {
@@ -647,8 +647,8 @@
       "section": "reference",
       "kind": "official",
       "officialPath": "api/system-one.md",
-      "size": 30137,
-      "hash": "966a4990ee38",
+      "size": 30389,
+      "hash": "f806bb9fabc3",
       "translatedAtHash": "5e6261f6f621"
     },
     {
@@ -919,6 +919,15 @@
       "officialPath": "api/regional-endpoints.md",
       "size": 3453,
       "hash": "3c23d347c6bb",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "cookbooks/citation_check/typescript",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "cookbooks/citation_check/typescript.md",
+      "size": 20297,
+      "hash": "fa07be799267",
       "translatedAtHash": null
     }
   ]

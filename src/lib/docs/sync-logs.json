@@ -1,5 +1,123 @@
 [
   {
+    "id": "202612240405",
+    "capturedAt": "2026-12-24T04:05:12.711Z",
+    "summary": "10 处官网变动（新增 1 / 改动 5 / 删除 4）",
+    "llmsHash": "1e13435c10a5",
+    "changes": [
+      {
+        "kind": "modified",
+        "slug": "cookbooks",
+        "title": "Cookbooks",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks",
+        "handbookHref": "/docs/cookbooks",
+        "location": "侧栏「食谱」→「Cookbooks」· 本站 /docs/cookbooks",
+        "prevHash": "820678a15cfc",
+        "nextHash": "f614e8f81f5f",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "concepts/use-case-map",
+        "title": "Use cases",
+        "officialUrl": "https://docs.typesafe.ai/concepts/use-case-map",
+        "handbookHref": "/docs/concepts/use-case-map",
+        "location": "侧栏「TypeSafe 基础」→「Use cases」· 本站 /docs/concepts/use-case-map",
+        "prevHash": "68959a013155",
+        "nextHash": "cfbbe78a8e34",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "patterns/confidence-routing",
+        "title": "Routing by confidence",
+        "officialUrl": "https://docs.typesafe.ai/patterns/confidence-routing",
+        "handbookHref": "/docs/patterns/confidence-routing",
+        "location": "侧栏「模式」→「Routing by confidence」· 本站 /docs/patterns/confidence-routing",
+        "prevHash": "1d10c419ab11",
+        "nextHash": "04099bc5d603",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "patterns/intent-routing",
+        "title": "patterns/intent-routing",
+        "officialUrl": "https://docs.typesafe.ai/patterns/intent-routing",
+        "handbookHref": "/docs/patterns/intent-routing",
+        "location": "侧栏「模式」→「patterns/intent-routing」· 本站 /docs/patterns/intent-routing",
+        "prevHash": "50db5989ad01",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "sdk/python/usage",
+        "title": "sdk/python/usage",
+        "officialUrl": "https://docs.typesafe.ai/sdk/python/usage",
+        "handbookHref": "/docs/sdk/python/usage",
+        "location": "侧栏「SDK」→「sdk/python/usage」· 本站 /docs/sdk/python/usage",
+        "prevHash": "bd11cbe5cbcb",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "api",
+        "title": "api",
+        "officialUrl": "https://docs.typesafe.ai/api",
+        "handbookHref": "/docs/api",
+        "location": "侧栏「参考」→「api」· 本站 /docs/api",
+        "prevHash": "37f0f3a41917",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "model-jaggedness/jev-1.13",
+        "title": "model-jaggedness/jev-1.13",
+        "officialUrl": "https://docs.typesafe.ai/model-jaggedness/jev-1.13",
+        "handbookHref": "/docs/model-jaggedness/jev-1.13",
+        "location": "侧栏「参考」→「model-jaggedness/jev-1.13」· 本站 /docs/model-jaggedness/jev-1.13",
+        "prevHash": "8af0f8ff8aeb",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "cookbooks/citation_check",
+        "title": "Double-checking citations",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks/citation_check",
+        "handbookHref": "/docs/cookbooks/citation_check",
+        "location": "侧栏「食谱」→「Double-checking citations」· 本站 /docs/cookbooks/citation_check",
+        "prevHash": "972ed7d5b1b3",
+        "nextHash": "8094d71f10f6",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "api/system-one",
+        "title": "System One",
+        "officialUrl": "https://docs.typesafe.ai/api/system-one",
+        "handbookHref": "/docs/api/system-one",
+        "location": "侧栏「参考」→「System One」· 本站 /docs/api/system-one",
+        "prevHash": "966a4990ee38",
+        "nextHash": "f806bb9fabc3",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "added",
+        "slug": "cookbooks/citation_check/typescript",
+        "title": "Double-checking citations",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks/citation_check/typescript",
+        "handbookHref": "/docs/cookbooks/citation_check/typescript",
+        "location": "侧栏「食谱」→「Double-checking citations」· 本站 /docs/cookbooks/citation_check/typescript",
+        "prevHash": null,
+        "nextHash": "fa07be799267",
+        "note": "官网新增页面，等待每日例行汉化写入中文页。"
+      }
+    ]
+  },
+  {
     "id": "202612232224",
     "capturedAt": "2026-12-23T22:24:40.641Z",
     "summary": "4 处官网变动（新增 0 / 改动 0 / 删除 4）",
