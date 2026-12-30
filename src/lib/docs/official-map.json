@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-29",
+  "capturedAt": "2026-12-30",
   "source": "https://docs.typesafe.ai/llms.txt",
-  "llmsHash": "1e13435c10a5",
+  "llmsHash": "51843f43b448",
   "docs": [
     {
       "slug": "architecture",
@@ -45,7 +45,7 @@
       "kind": "official",
       "officialPath": "introduction.md",
       "size": 5477,
-      "hash": "17cbe17dad90",
+      "hash": "1f50f1e5d978",
       "translatedAtHash": "8fa5dd1b6e7d"
     },
     {
@@ -53,8 +53,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "/introduction/coding-agents",
-      "size": 5503,
-      "hash": "cd358894d93c",
+      "size": 5750,
+      "hash": "7e72da8f59b2",
       "translatedAtHash": "591c36ffd02b"
     },
     {
@@ -62,8 +62,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "introduction/machine-learning-primer.md",
-      "size": 5281,
-      "hash": "084fb20f15dc",
+      "size": 5268,
+      "hash": "8960cbddb915",
       "translatedAtHash": "45e6a22bc175"
     },
     {
@@ -80,8 +80,8 @@
       "section": "foundations",
       "kind": "official",
       "officialPath": "concepts/how-to-build-with-system-one.md",
-      "size": 20241,
-      "hash": "32bf3f83714f",
+      "size": 20248,
+      "hash": "eb29804e3f7b",
       "translatedAtHash": "d9f4d34c1349"
     },
     {
@@ -99,7 +99,7 @@
       "kind": "official",
       "officialPath": "concepts/system-one.md",
       "size": 4775,
-      "hash": "3da12211cd79",
+      "hash": "9264f8ad581d",
       "translatedAtHash": "bd5ecf9c18ad"
     },
     {
@@ -116,8 +116,8 @@
       "section": "foundations",
       "kind": "official",
       "officialPath": "confidence.md",
-      "size": 15712,
-      "hash": "af008cbbb5ef",
+      "size": 16052,
+      "hash": "99d278bec191",
       "translatedAtHash": "5c325ec0c0b6"
     },
     {
@@ -125,8 +125,8 @@
       "section": "primitives",
       "kind": "official",
       "officialPath": "primitives.md",
-      "size": 16836,
-      "hash": "c1ab53a89953",
+      "size": 17236,
+      "hash": "ec5de1a0a96b",
       "translatedAtHash": "eb51deaaa836"
     },
     {
@@ -143,8 +143,8 @@
       "section": "primitives",
       "kind": "official",
       "officialPath": "primitives/choice.md",
-      "size": 16247,
-      "hash": "56653f48f264",
+      "size": 16737,
+      "hash": "3ee0743fbe16",
       "translatedAtHash": "4c55085131f8"
     },
     {
@@ -161,8 +161,8 @@
       "section": "primitives",
       "kind": "official",
       "officialPath": "primitives/score.md",
-      "size": 21069,
-      "hash": "a3bbb36c3d22",
+      "size": 21300,
+      "hash": "af7593321e1e",
       "translatedAtHash": "ee6afe3494b8"
     },
     {
@@ -170,8 +170,8 @@
       "section": "patterns",
       "kind": "official",
       "officialPath": "patterns.md",
-      "size": 4015,
-      "hash": "398f72878fc7",
+      "size": 4046,
+      "hash": "8ab34700e2dd",
       "translatedAtHash": "570ac5ae2a45"
     },
     {
@@ -198,7 +198,7 @@
       "kind": "official",
       "officialPath": "patterns/fan-out.md",
       "size": 7204,
-      "hash": "e415c48b62dc",
+      "hash": "2f0ff146da1f",
       "translatedAtHash": "8d7a251ea6b7"
     },
     {
@@ -746,8 +746,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "patterns/companion-noul.md",
-      "size": 9580,
-      "hash": "1b98c474ceae",
+      "size": 10100,
+      "hash": "3bd5629dc020",
       "translatedAtHash": null
     },
     {
@@ -755,8 +755,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "patterns/probability-routing.md",
-      "size": 8043,
-      "hash": "81c6fe5b85f3",
+      "size": 8112,
+      "hash": "8e809fadcb1c",
       "translatedAtHash": null
     },
     {
