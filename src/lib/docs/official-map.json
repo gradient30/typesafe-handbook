@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-30",
   "source": "https://docs.typesafe.ai/llms.txt",
-  "llmsHash": "51843f43b448",
+  "llmsHash": "fc6279e9a998",
   "docs": [
     {
       "slug": "architecture",
@@ -35,8 +35,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "/cookbooks",
-      "size": 10972,
-      "hash": "f614e8f81f5f",
+      "size": 11305,
+      "hash": "52e520b0fadc",
       "translatedAtHash": "0fa0717f3815"
     },
     {
@@ -44,8 +44,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "introduction.md",
-      "size": 5477,
-      "hash": "1f50f1e5d978",
+      "size": 5875,
+      "hash": "02a39faf9f81",
       "translatedAtHash": "8fa5dd1b6e7d"
     },
     {
@@ -53,8 +53,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "/introduction/coding-agents",
-      "size": 5750,
-      "hash": "7e72da8f59b2",
+      "size": 5715,
+      "hash": "800c98d80975",
       "translatedAtHash": "591c36ffd02b"
     },
     {
@@ -71,8 +71,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "introduction/quickstart.md",
-      "size": 15611,
-      "hash": "3a326293b760",
+      "size": 15716,
+      "hash": "0c02678da86b",
       "translatedAtHash": "c30183944985"
     },
     {
@@ -89,8 +89,8 @@
       "section": "foundations",
       "kind": "official",
       "officialPath": "concepts/state.md",
-      "size": 4126,
-      "hash": "6c3ba2fbdfea",
+      "size": 4319,
+      "hash": "b6653faa4b37",
       "translatedAtHash": "0c78c1a347bd"
     },
     {
@@ -98,8 +98,8 @@
       "section": "foundations",
       "kind": "official",
       "officialPath": "concepts/system-one.md",
-      "size": 4775,
-      "hash": "9264f8ad581d",
+      "size": 4745,
+      "hash": "033bb58e816f",
       "translatedAtHash": "bd5ecf9c18ad"
     },
     {
@@ -107,8 +107,8 @@
       "section": "foundations",
       "kind": "official",
       "officialPath": "concepts/use-case-map.md",
-      "size": 28417,
-      "hash": "cfbbe78a8e34",
+      "size": 28395,
+      "hash": "aba53654447f",
       "translatedAtHash": "8fcbbe46f7b5"
     },
     {
@@ -125,8 +125,8 @@
       "section": "primitives",
       "kind": "official",
       "officialPath": "primitives.md",
-      "size": 17236,
-      "hash": "ec5de1a0a96b",
+      "size": 17221,
+      "hash": "22b95f446942",
       "translatedAtHash": "eb51deaaa836"
     },
     {
@@ -143,8 +143,8 @@
       "section": "primitives",
       "kind": "official",
       "officialPath": "primitives/choice.md",
-      "size": 16737,
-      "hash": "3ee0743fbe16",
+      "size": 16736,
+      "hash": "1e7e98185f61",
       "translatedAtHash": "4c55085131f8"
     },
     {
@@ -152,8 +152,8 @@
       "section": "primitives",
       "kind": "official",
       "officialPath": "primitives/noul.md",
-      "size": 17453,
-      "hash": "e6886f42ba90",
+      "size": 17466,
+      "hash": "e98605a08ca9",
       "translatedAtHash": "8b04eed7b25e"
     },
     {
@@ -161,8 +161,8 @@
       "section": "primitives",
       "kind": "official",
       "officialPath": "primitives/score.md",
-      "size": 21300,
-      "hash": "af7593321e1e",
+      "size": 21841,
+      "hash": "0ec6b7710314",
       "translatedAtHash": "ee6afe3494b8"
     },
     {
@@ -413,8 +413,8 @@
       "section": "reference",
       "kind": "official",
       "officialPath": "models.md",
-      "size": 11592,
-      "hash": "9b288a33165f",
+      "size": 11602,
+      "hash": "77b5d7255a85",
       "translatedAtHash": "b643bc957614"
     },
     {
@@ -422,8 +422,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/autoformat.md",
-      "size": 42312,
-      "hash": "66391af6ffe1",
+      "size": 42447,
+      "hash": "fb1875a4d495",
       "translatedAtHash": "c23355f56ea5"
     },
     {
@@ -485,8 +485,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/date_extraction_cookbook.md",
-      "size": 24670,
-      "hash": "25732e50af13",
+      "size": 24826,
+      "hash": "68577c0b7268",
       "translatedAtHash": "c216cb3d293a"
     },
     {
@@ -557,8 +557,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/sde_cascade.md",
-      "size": 26125,
-      "hash": "87b51730922c",
+      "size": 26082,
+      "hash": "bd893af69dbf",
       "translatedAtHash": "03675753d74f"
     },
     {
@@ -584,8 +584,8 @@
       "section": "cookbooks",
       "kind": "official",
       "officialPath": "cookbooks/twitch_chat_filter.md",
-      "size": 26056,
-      "hash": "40eab6c8177e",
+      "size": 26205,
+      "hash": "ce81c5e37f39",
       "translatedAtHash": "5cb7a3d1d62e"
     },
     {
@@ -665,8 +665,8 @@
       "section": "reference",
       "kind": "official",
       "officialPath": "api/errors.md",
-      "size": 4089,
-      "hash": "ce6d04de87b5",
+      "size": 4060,
+      "hash": "5bc1b247ea3f",
       "translatedAtHash": "0aee0bfc3052"
     },
     {
@@ -854,8 +854,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/question_tuning.md",
-      "size": 60851,
-      "hash": "feb05595bdbc",
+      "size": 60833,
+      "hash": "09cce7195ba6",
       "translatedAtHash": null
     },
     {
@@ -881,8 +881,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "demos/generative-ui.md",
-      "size": 15919,
-      "hash": "d03fc14ff075",
+      "size": 16077,
+      "hash": "753a72f04c88",
       "translatedAtHash": null
     },
     {
@@ -899,8 +899,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/web_search_answers.md",
-      "size": 45616,
-      "hash": "761de118f32e",
+      "size": 45628,
+      "hash": "68a04835d59b",
       "translatedAtHash": null
     },
     {
@@ -928,6 +928,51 @@
       "officialPath": "cookbooks/citation_check/typescript.md",
       "size": 20292,
       "hash": "6713a8b761c5",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "best-practices",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "best-practices.md",
+      "size": 4642,
+      "hash": "fe3f48e72b36",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "best-practices/judgments-not-decisions",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "best-practices/judgments-not-decisions.md",
+      "size": 7790,
+      "hash": "2c90f949ca7a",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "best-practices/decomposition",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "best-practices/decomposition.md",
+      "size": 10185,
+      "hash": "38ef6df607c3",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "best-practices/structure-state-and-questions",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "best-practices/structure-state-and-questions.md",
+      "size": 14131,
+      "hash": "7f4d17be666c",
+      "translatedAtHash": null
+    },
+    {
+      "slug": "cookbooks/generative_ui",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "cookbooks/generative_ui.md",
+      "size": 63891,
+      "hash": "10e509e78b7d",
       "translatedAtHash": null
     }
   ]
