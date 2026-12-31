@@ -1,5 +1,101 @@
 [
   {
+    "id": "202612311339",
+    "capturedAt": "2026-12-31T13:39:50.608Z",
+    "summary": "8 处官网变动（新增 0 / 改动 3 / 删除 5）",
+    "llmsHash": "fc6279e9a998",
+    "changes": [
+      {
+        "kind": "removed",
+        "slug": "concepts/how-to-build-with-system-one",
+        "title": "concepts/how-to-build-with-system-one",
+        "officialUrl": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one",
+        "handbookHref": "/docs/concepts/how-to-build-with-system-one",
+        "location": "侧栏「TypeSafe 基础」→「concepts/how-to-build-with-system-one」· 本站 /docs/concepts/how-to-build-with-system-one",
+        "prevHash": "eb29804e3f7b",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "patterns/intent-routing",
+        "title": "patterns/intent-routing",
+        "officialUrl": "https://docs.typesafe.ai/patterns/intent-routing",
+        "handbookHref": "/docs/patterns/intent-routing",
+        "location": "侧栏「模式」→「patterns/intent-routing」· 本站 /docs/patterns/intent-routing",
+        "prevHash": "50db5989ad01",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "sdk/python/usage",
+        "title": "sdk/python/usage",
+        "officialUrl": "https://docs.typesafe.ai/sdk/python/usage",
+        "handbookHref": "/docs/sdk/python/usage",
+        "location": "侧栏「SDK」→「sdk/python/usage」· 本站 /docs/sdk/python/usage",
+        "prevHash": "bd11cbe5cbcb",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "api",
+        "title": "api",
+        "officialUrl": "https://docs.typesafe.ai/api",
+        "handbookHref": "/docs/api",
+        "location": "侧栏「参考」→「api」· 本站 /docs/api",
+        "prevHash": "37f0f3a41917",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "removed",
+        "slug": "model-jaggedness/jev-1.13",
+        "title": "model-jaggedness/jev-1.13",
+        "officialUrl": "https://docs.typesafe.ai/model-jaggedness/jev-1.13",
+        "handbookHref": "/docs/model-jaggedness/jev-1.13",
+        "location": "侧栏「参考」→「model-jaggedness/jev-1.13」· 本站 /docs/model-jaggedness/jev-1.13",
+        "prevHash": "8af0f8ff8aeb",
+        "nextHash": null,
+        "note": "官网索引里已经找不到这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "cookbooks/citation_check",
+        "title": "Double-checking citations",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks/citation_check",
+        "handbookHref": "/docs/cookbooks/citation_check",
+        "location": "侧栏「食谱」→「Double-checking citations」· 本站 /docs/cookbooks/citation_check",
+        "prevHash": "76ba445e828e",
+        "nextHash": "d841f78b272d",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "cookbooks/citation_check/typescript",
+        "title": "Double-checking citations",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks/citation_check/typescript",
+        "handbookHref": "/docs/cookbooks/citation_check/typescript",
+        "location": "侧栏「食谱」→「Double-checking citations」· 本站 /docs/cookbooks/citation_check/typescript",
+        "prevHash": "6713a8b761c5",
+        "nextHash": "99ede4b62287",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      },
+      {
+        "kind": "modified",
+        "slug": "cookbooks/generative_ui",
+        "title": "Generative UI coffee ordering with Jev",
+        "officialUrl": "https://docs.typesafe.ai/cookbooks/generative_ui",
+        "handbookHref": "/docs/cookbooks/generative_ui",
+        "location": "侧栏「食谱」→「Generative UI coffee ordering with Jev」· 本站 /docs/cookbooks/generative_ui",
+        "prevHash": "10e509e78b7d",
+        "nextHash": "0b19da3b4362",
+        "note": "官网正文哈希变化，对照表标「待更新」，下一次例行汉化会重译这一页。"
+      }
+    ]
+  },
+  {
     "id": "202612310418",
     "capturedAt": "2026-12-31T04:18:27.177Z",
     "summary": "5 处官网变动（新增 0 / 改动 0 / 删除 5）",

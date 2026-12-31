@@ -441,7 +441,7 @@
       "kind": "official",
       "officialPath": "cookbooks/citation_check.md",
       "size": 18958,
-      "hash": "76ba445e828e",
+      "hash": "d841f78b272d",
       "translatedAtHash": "2497e2c62a4c"
     },
     {
@@ -926,8 +926,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/citation_check/typescript.md",
-      "size": 20292,
-      "hash": "6713a8b761c5",
+      "size": 20519,
+      "hash": "99ede4b62287",
       "translatedAtHash": null
     },
     {
@@ -971,8 +971,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "cookbooks/generative_ui.md",
-      "size": 63891,
-      "hash": "10e509e78b7d",
+      "size": 64117,
+      "hash": "0b19da3b4362",
       "translatedAtHash": null
     }
   ]
